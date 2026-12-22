@@ -1,16 +1,27 @@
-## Hi there 👋
+<div dir="rtl">
 
-<!--
-**raastafzaar/raastafzaar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🕊️ راستافزار | RaastAfzaar
 
-Here are some ideas to get you started:
+**اپلیکیشن‌های آزاد و متن‌باز، برای همه.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+راستافزار جایی برای معرفی و انتشار اپلیکیشن‌های آزاد و متن‌باز فارسی است؛ نرم‌افزارهایی ساده و کاربردی که هر کسی می‌تواند استفاده کند، یاد بگیرد و در بهتر شدنشان شریک شود.
+
+## 📱 اپلیکیشن‌ها
+
+### [دستیار معلم](https://github.com/raastafzaar/dastyar-moalem)
+
+اپلیکیشن دستیار معلم دبستان؛ برای مدیریت کلاس، حضور و غیاب و ثبت نمرات.
+
+## 🌱 باور ما
+
+- نرم‌افزار باید آزاد و در دسترس همه باشد.
+- سادگی و کاربردی بودن، مهم‌تر از پیچیدگی است.
+- هر پروژه با مشارکت کاربران بهتر می‌شود.
+
+مجوز هر پروژه داخل همان ریپازیتوری مشخص شده است.
+
+</div>
+
+---
+
+**RaastAfzaar** showcases free and open-source Persian apps — simple, practical software anyone can use, learn from, and help improve.
